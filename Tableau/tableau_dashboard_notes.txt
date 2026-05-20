@@ -1,0 +1,5 @@
+Create charts for:
+1. Total Orders by Menu Item
+2. Revenue by Category
+3. Booking Count by Date
+4. Top Selling Menu Items
